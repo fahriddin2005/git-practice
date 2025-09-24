@@ -1,2 +1,1 @@
-# GIT Practice
-## Added about section
+# Git Practice
